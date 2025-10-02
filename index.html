@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     
+<style>
+
+
+  *{
+    margin: 0;
+    padding: 0;
+  }
+
+  .navegador ul{
+    background-color: rgb(27, 203, 115);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+  }
+  .navegador ul li a{
+    padding: 15px 20px;
+    display: block;
+    text-decoration: none;
+    color: black;
+  }
+  .navegador ul li a:hover{
+    background-color: rgb(39, 149, 94);
+    color: white;
+  }
+/* --- ESTILO 3: MODO OSCURO --- */
+.tabla-oscura {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 15px 0;
+  font-family: 'Inter', sans-serif;
+  color: #ecf0f1; /* Texto claro */
+  background-color: #2c3e50; /* Fondo principal oscuro */
+  border-radius: 8px;
+  
+}
+
+.tabla-oscura caption {
+  font-size: 24px;
+  padding: 15px;
+  color: #ffffff;
+  background-color: #34495e;
+}
+
+.tabla-oscura th,
+.tabla-oscura td {
+  padding: 14px 18px;
+  border: 1px solid #34495e; /* Bordes sutiles */
+}
+
+.tabla-oscura thead th {
+  background-color: #95a5a6;
+  color: #2c3e50;
+  font-weight: bold;
+  text-align: center;
+}
+
+.tabla-oscura tbody th {
+  background-color: #34495e;
+}
+
+.tabla-oscura tbody tr:hover {
+  background-color: #46627f;
+}
+
+/* Estilo especial para la celda de Receso */
+.tabla-oscura td[colspan="5"] {
+  text-align: center;
+  background-color: #1f2b38;
+  font-style: italic;
+  font-weight: bold;
+}
+</style>
+
+
+
+
+
+  </head>
+  <body>
+    <nav class="navegador"> 
+<ul>
+ <li><a href="#">inicio</a></li>
+ <li><a href="#">pagina1</a></li>
+ <li><a href="#">pagina2</a></li>
+ <li><a href="#">pagina3</a></li>
+
+
+
+
+</ul>
+
+
+
+    </nav>
+
+<h1>Horario Semanal</h1>
+
+  <table class="tabla-oscura">
+    <caption>Grado 5° - Semana</caption>
+    <thead>
+      <tr>
+        <th scope="col">Hora</th>
+        <th scope="col">Martes</th>
+        <th scope="col">Lunes</th>
+        <th scope="col">Miércoles</th>
+        <th scope="col">Jueves</th>
+        <th scope="col">Viernes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th >7:00 - 8:00</th>
+        <td>Matemáticas</td><td>Lengua</td><td>Ciencias</td><td>Arte</td><td>Inglés</td>
+      </tr>
+      <tr>
+        <th >8:00 - 9:00</th>
+        <td>Lengua</td><td>Matemáticas</td><td>Educ. Física</td><td>Inglés</td><td>Ciencias</td>
+      </tr>
+      <tr>
+        <th >9:00 - 9:30</th>
+        <td colspan="5">Receso</td>
+      </tr>
+      <tr>
+        <th scope="row">9:30 - 10:30</th>
+        <td>Ciencias</td><td>Arte</td><td>Lengua</td><td>Matemáticas</td><td>Educ. Física</td>
+      </tr>
+    </tbody>
+  </table>
+
+  </body>
+</html>
